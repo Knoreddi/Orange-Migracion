@@ -2,6 +2,14 @@
 
 Phase 1 is a local Streamlit application that reads a Jira subscription from one Microsoft 365 shared mailbox folder, previews up to four issue rows, and submits a test email only after a separate click. It does not call Jira APIs.
 
+## Abrir la interfaz en Windows con doble clic
+
+1. Instala Python 3.12 o posterior desde [python.org](https://www.python.org/downloads/windows/) y marca **Add python.exe to PATH** durante la instalación.
+2. En GitHub, pulsa **Code → Download ZIP**. Extrae el ZIP en una carpeta de tu ordenador.
+3. Dentro de esa carpeta, haz doble clic en **INICIAR_EN_WINDOWS.bat**. La primera vez instalará las dependencias; después abrirá la interfaz en tu navegador. Mantén abierta la ventana de comandos mientras uses la aplicación.
+
+La interfaz necesita las credenciales de Microsoft Graph autorizadas para leer el buzón real. No las introduzcas en GitHub ni en este chat; escríbelas en los campos de la aplicación.
+
 ## Windows 11 setup (VS Code)
 
 Install Python 3.12 or newer and open this folder in VS Code. In its PowerShell terminal:
